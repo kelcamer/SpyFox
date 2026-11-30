@@ -1,7 +1,7 @@
 // Offline cache: the game is one HTML file plus fonts.
-const CACHE = 'spyfox-v1';
+const CACHE = 'spyfox-v2';
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'icon.svg'])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'])));
   self.skipWaiting();
 });
 self.addEventListener('activate', (e) => {
