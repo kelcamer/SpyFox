@@ -23,7 +23,9 @@ const full = `<!doctype html>
 <meta name="description" content="Spy Fox in Dry Cereal: a fan-made mobile tribute adventure.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Spy Fox">
 </head>
 <body>
 ${fragment}

@@ -46,6 +46,8 @@ Source lives in `src/`:
 | `src/js/minigames.js` | Go Fish and the cowbell code |
 | `src/js/main.js` | Title screen, cutscenes, hints, boot |
 
+The home-screen icon is `public/icon.svg`; after editing it, run `node tools/make-icons.mjs` to regenerate the PNG sizes phones use.
+
 Pushing to `main` deploys to GitHub Pages through `.github/workflows/pages.yml`. Turn on Pages once under **Settings → Pages → Source: GitHub Actions**.
 
 ---

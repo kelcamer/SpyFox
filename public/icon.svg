@@ -1,11 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#120d24"/>
-  <circle cx="256" cy="270" r="190" fill="none" stroke="#ffc93c" stroke-width="14" opacity=".5"/>
-  <g transform="translate(220,300) scale(2.6)" stroke="#20152b" stroke-width="5" stroke-linejoin="round">
-    <path d="M-34,-18 L-46,-80 L-6,-38 Z" fill="#f08a24"/><path d="M4,-40 L22,-88 L40,-26 Z" fill="#f08a24"/>
-    <path d="M-46,0 C-48,-36 -20,-48 6,-46 C34,-44 52,-26 52,-4 C52,22 30,36 0,36 C-28,36 -44,22 -46,0Z" fill="#f08a24"/>
-    <path d="M18,-6 C44,-14 76,-8 88,2 C82,18 56,28 30,28 C16,26 10,8 18,-6Z" fill="#fff1dc"/>
-    <ellipse cx="88" cy="1" rx="10" ry="8" fill="#20152b"/>
-    <path d="M-8,-20 L50,-20 L46,-6 L28,-6 L22,-14 L16,-6 L-2,-6 Z" fill="#20152b"/>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#3b2a7a"/>
+      <stop offset="1" stop-color="#120d24"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="262" r="214" fill="none" stroke="#ffc93c" stroke-width="10" opacity=".35"/>
+  <circle cx="256" cy="262" r="182" fill="none" stroke="#ffc93c" stroke-width="7" opacity=".55"/>
+  <g stroke="#20152b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <path d="M118 236 L104 74 L222 160 Z" fill="#f08a24"/>
+    <path d="M394 236 L408 74 L290 160 Z" fill="#f08a24"/>
+    <path d="M132 196 L126 112 L192 160 Z" fill="#7a3410" stroke="none"/>
+    <path d="M380 196 L386 112 L320 160 Z" fill="#7a3410" stroke="none"/>
+    <!-- face -->
+    <path d="M256 140 C340 140 404 180 410 250 C414 300 352 360 256 404 C160 360 98 300 102 250 C108 180 172 140 256 140 Z" fill="#f08a24"/>
+    <!-- white cheeks and muzzle -->
+    <path d="M110 268 C150 290 196 300 230 318 L256 404 C176 368 120 320 110 268 Z" fill="#fff1dc" stroke="none"/>
+    <path d="M402 268 C362 290 316 300 282 318 L256 404 C336 368 392 320 402 268 Z" fill="#fff1dc" stroke="none"/>
+    <path d="M256 140 C340 140 404 180 410 250 C414 300 352 360 256 404 C160 360 98 300 102 250 C108 180 172 140 256 140 Z" fill="none"/>
+    <!-- sunglasses -->
+    <path d="M136 226 L376 226" stroke-width="16"/>
+    <path d="M140 222 L240 222 L232 262 C226 284 160 290 148 262 Z" fill="#20152b"/>
+    <path d="M372 222 L272 222 L280 262 C286 284 352 290 364 262 Z" fill="#20152b"/>
+    <path d="M166 238 L196 238" stroke="#7fe3ff" stroke-width="9"/>
+    <path d="M298 238 L328 238" stroke="#7fe3ff" stroke-width="9"/>
+    <!-- nose and smirk -->
+    <ellipse cx="256" cy="352" rx="24" ry="17" fill="#20152b"/>
+    <path d="M232 384 Q262 396 286 378" fill="none" stroke-width="9"/>
+    <!-- bow tie -->
+    <path d="M256 430 L194 402 L194 462 Z" fill="#e8324a"/>
+    <path d="M256 430 L318 402 L318 462 Z" fill="#e8324a"/>
+    <circle cx="256" cy="430" r="17" fill="#b0233a"/>
   </g>
 </svg>
